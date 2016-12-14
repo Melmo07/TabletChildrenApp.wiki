@@ -1,5 +1,3 @@
-#Next steps
-
 ##Sewing together the animations
 
 One possibility is using a timer: after e.g. 100 seconds, current sprite leaves to the right and new one comes in from the left. Complicated, bc we would also have to disable the interactions for that period.
