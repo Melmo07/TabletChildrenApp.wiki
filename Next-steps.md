@@ -9,6 +9,6 @@ Last resort: swipe or change with buttons to the left and right. Then it would n
 How to organize them into 1 folder and 1 file?
 
 
----
+##Adapt from mouseEvents to touchEvents
 
 Animations triggered by click should work also work somehow with touch. Long tap, double-tap...? Right now it uses the last touchpoints X and Y as mouseX and mouseY, and there is nothing that equals click.
