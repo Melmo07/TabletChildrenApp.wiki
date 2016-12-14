@@ -1,5 +1,3 @@
-#Already done
-
 ##Dog
 The dog walks in, can change direction based on mouse position or touchX. On click, it sits down and stands up in a loop until I move the mouse. I cannot trigger the same animation on tablet.
 
