@@ -6,6 +6,9 @@ Another one is putting no borders on X, if sprite.x is <0 or >windowWidth, then 
 
 Last resort: swipe or change with buttons to the left and right. Then it would not be a safari, but a zoo.
 
+How to organize them into 1 folder and 1 file?
+
+
 ---
 
-How to organize them into 1 folder and 1 file?
+Animations triggered by click should work also work somehow with touch. Long tap, double-tap...? Right now it uses the last touchpoints X and Y as mouseX and mouseY, and there is nothing that equals click.
