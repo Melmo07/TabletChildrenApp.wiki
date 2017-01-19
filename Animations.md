@@ -1,8 +1,8 @@
-Right now we are trying out and collecting some animated figures with some kind of reaction on touch. When they come together, it would be like a safari, where characters come, stay and leave, and children can interact with them while they are there, but then have to accept when a new figure comes along.
+We are trying out and collecting some animated figures with some kind of reaction on touch. When they come together, it would be like a safari, where characters come, stay and leave, and children can interact with them while they are there, but then have to accept when a new figure comes along.
 
 
 ##Dog
-The dog walks in, can change direction based on mouse position or touchX. On click, it sits down and stands up in a loop until I move the mouse. I cannot trigger the same animation on tablet.
+The dog walks in, can change direction based on mouse position or touchX. On click, it sits down and stands up in a loop until I move the mouse. I cannot trigger the same animation on tablet. Distinguishing between quick touch and drag or holding down is needed to replace the difference of mouse position and click.
 
 ##Turtle
 The dog walks in, can change direction based on mouse position or touchX. On click, it goes back into its shell and comes out in a loop until I move the mouse. I cannot trigger the same animation on tablet.
